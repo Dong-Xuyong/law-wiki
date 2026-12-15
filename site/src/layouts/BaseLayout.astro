@@ -41,16 +41,13 @@ const currentAttr = (id: Props["current"]) => (current === id ? "page" : undefin
     <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/ui/shell.css?v=1" />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
-    <title>Legal Research Wiki</title>
+    <title>Law</title>
     <script is:inline defer src={`${base}/dong-ui/theme.js`}></script>
   </head>
   <body class:list={["dx", { "map-page": wide }]}>
     <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
     <header class="dx-header">
-      <a class="dx-home" href="/" aria-label="Home">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
-      </a>
-      <h1 class="dx-title">Legal Research Wiki</h1>
+      <h1 class="dx-title"><a class="dx-title-link" href="https://dong-xuyong.github.io/" aria-label="Back to apps hub">Law</a></h1>
       <div class="dx-actions">
         <button
           type="button"

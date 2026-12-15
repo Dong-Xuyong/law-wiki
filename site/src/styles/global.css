@@ -144,6 +144,29 @@ h1.dx-title {
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.2;
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  text-overflow: clip;
+}
+h1.dx-title .dx-title-link {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 4px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 10px;
+}
+h1.dx-title .dx-title-link:hover,
+h1.dx-title .dx-title-link:active {
+  color: inherit;
+}
+h1.dx-title .dx-title-link:focus-visible {
+  outline: 2px solid var(--dx-accent, #1d4ed8);
+  outline-offset: 2px;
 }
 .dx-home,
 .dx-tabs > a {
